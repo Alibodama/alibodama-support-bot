@@ -24,3 +24,7 @@ jobs:
         run: node --input-type=module --check < src/index.js
       - name: Compile Python bot
         run: python -m py_compile bot.py
+      - name: Validate D1 schema
+        run: python -c "import sqlite3; db=sqlite3.connect(':memory:'); db.executescript(open('schema.sql', encoding='utf-8').read()); assert {'users','messages','tickets'} <= {r[0] for r in db.execute('SELECT name FROM sqlite_master WHERE type=\\'table\\'')}; print('D1 schema OK')"
+      - name: Run schema tests
+        run: python -m unittest discover -s tests -v
