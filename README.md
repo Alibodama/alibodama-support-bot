@@ -54,11 +54,7 @@ BOT_TOKEN=توکن جدید BotFather
 WEBHOOK_SECRET=یک مقدار تصادفی قوی
 ```
 
-و این مقدار از قبل در `wrangler.jsonc` تنظیم شده:
-
-```
-ADMIN_CHAT_ID=6804185478
-```
+شناسهٔ چت مدیر را به‌صورت متغیر `ADMIN_CHAT_ID` در Cloudflare Worker settings تنظیم کن؛ این شناسه در مخزن عمومی ذخیره نمی‌شود.
 
 **توکن Telegram را داخل GitHub commit نکن.**
 
