@@ -1,3 +1,8 @@
+<!-- ALIBODAMA_PROJECT_PREVIEW -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/projects/alibodama-support-bot.svg" width="100%" alt="alibodama support bot — ALIBODAMA project preview" />
+</div>
+
 <div align="center">
   <a href="https://github.com/Alibodama"><img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/repository-banner.svg" alt="ALIBODAMA Open Source" width="100%" /></a>
 </div>
