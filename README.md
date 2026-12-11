@@ -1,5 +1,7 @@
 # 🤖 Alibodama Support Bot — Cloudflare Edition
 
+[🇮🇷 فارسی](README.md)　|　[🇬🇧 English](README.en.md)
+
 ربات پشتیبانی رسمی Alibodama که برای **Cloudflare Workers + D1 + KV** آماده شده است.
 
 ## ✨ امکانات
@@ -32,11 +34,20 @@
 
 ## ☁️ Cloudflare
 
-این نسخه از D1 و KV استفاده می‌کند. Cloudflare رسماً امکان اتصال Worker به D1/KV از طریق bindings را فراهم می‌کند و Wrangler می‌تواند منابع لازم را هنگام Deploy provision کند. citeturn0search0turn0search2
+این نسخه از D1 و KV استفاده می‌کند. برای استقرار واقعی باید D1 و KV را در حساب Cloudflare خودت بسازی و شناسه‌های آن‌ها را در wrangler.jsonc قرار بدهی. citeturn0search0turn0search2
 
-### Secretهای لازم
+### ساخت منابع و تنظیمات لازم
 
-در Cloudflare این دو Secret را تعریف کن:
+ابتدا منابع را بساز:
+
+~~~bash
+npx wrangler d1 create alibodama-support-db
+npx wrangler kv namespace create KV
+~~~
+
+خروجی دستورها شامل شناسه‌های منابع است. مقدارهای `database_id` و `id` را در `wrangler.jsonc` با شناسه‌های واقعی جایگزین کن. مقدارهای نمونه عمداً placeholder هستند و بدون این مرحله Deploy کامل نمی‌شود.
+
+سپس Secretهای لازم را ثبت کن:
 
 ```
 BOT_TOKEN=توکن جدید BotFather
