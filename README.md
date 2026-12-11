@@ -34,7 +34,7 @@
 
 ## ☁️ Cloudflare
 
-این نسخه از D1 و KV استفاده می‌کند. برای استقرار واقعی باید D1 و KV را در حساب Cloudflare خودت بسازی و شناسه‌های آن‌ها را در wrangler.jsonc قرار بدهی. citeturn0search0turn0search2
+این نسخه از D1 و KV استفاده می‌کند. برای استقرار واقعی باید D1 و KV را در حساب Cloudflare خودت بسازی و شناسه‌های آن‌ها را در wrangler.jsonc قرار بدهی.
 
 ### ساخت منابع و تنظیمات لازم
 
@@ -70,11 +70,11 @@ ADMIN_CHAT_ID=6804185478
 - `messages`
 - `tickets`
 
-D1 از SQL/SQLite استفاده می‌کند و Worker از binding با نام `DB` به دیتابیس دسترسی دارد. citeturn0search0turn0search4
+D1 از SQL/SQLite استفاده می‌کند و Worker از binding با نام `DB` به دیتابیس دسترسی دارد. [مستندات Cloudflare D1](https://developers.cloudflare.com/d1/)
 
 ## 🔑 KV
 
-KV با binding به نام `KV` استفاده می‌شود تا وضعیت «پاسخ دادن ادمین به یک کاربر» موقتاً ذخیره شود. Cloudflare KV برای داده‌های key-value و binding داخل Worker طراحی شده است. citeturn0search7
+KV با binding به نام `KV` استفاده می‌شود تا وضعیت «پاسخ دادن ادمین به یک کاربر» موقتاً ذخیره شود. Cloudflare KV برای داده‌های key-value و binding داخل Worker طراحی شده است. [مستندات Cloudflare KV](https://developers.cloudflare.com/kv/)
 
 ## 🚀 Deploy
 
@@ -86,7 +86,7 @@ npx wrangler deploy
 npx wrangler d1 execute alibodama-support-db --remote --file=./schema.sql
 ```
 
-Cloudflare برای D1 امکان اجرای schema روی دیتابیس Remote را با Wrangler فراهم می‌کند. citeturn0search0
+برای جزئیات، [مستندات اجرای D1 با Wrangler](https://developers.cloudflare.com/d1/wrangler-commands/).
 
 ## 🔐 تنظیم Webhook
 
@@ -96,7 +96,7 @@ Cloudflare برای D1 امکان اجرای schema روی دیتابیس Remote
 https://YOUR-WORKER.workers.dev/telegram/webhook
 ```
 
-Webhook باید HTTPS باشد و Telegram از طریق `setWebhook` آپدیت‌ها را به Worker ارسال می‌کند. همچنین `secret_token` باعث می‌شود Worker فقط درخواست‌هایی را که Secret درست دارند قبول کند. citeturn1search0turn1search1
+Webhook باید HTTPS باشد و Telegram از طریق `setWebhook` آپدیت‌ها را به Worker ارسال می‌کند. همچنین `secret_token` باعث می‌شود Worker فقط درخواست‌هایی را که Secret درست دارند قبول کند. [Telegram Bot API — setWebhook](https://core.telegram.org/bots/api#setwebhook)
 
 ## 👨‍💻 دستورات ادمین
 
@@ -111,7 +111,7 @@ Webhook باید HTTPS باشد و Telegram از طریق `setWebhook` آپدی�
 
 ## ⚠️ امنیت
 
-توکن ربات را در GitHub، README، کد یا پیام عمومی قرار نده. Telegram هم تأکید می‌کند که هر کسی توکن BotFather را داشته باشد می‌تواند کنترل کامل ربات را در اختیار بگیرد. citeturn1search8
+توکن ربات را در GitHub، README، کد یا پیام عمومی قرار نده. هر کسی توکن BotFather را داشته باشد می‌تواند کنترل کامل ربات را در اختیار بگیرد. [Telegram Bot API](https://core.telegram.org/bots/api)
 
 اگر توکن قبلی در جایی عمومی شده، از BotFather آن را باطل و یک توکن جدید ایجاد کن.
 
