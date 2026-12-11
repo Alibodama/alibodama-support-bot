@@ -1,3 +1,7 @@
+<div align="center">
+  <a href="https://github.com/Alibodama"><img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/repository-banner.svg" alt="ALIBODAMA Open Source" width="100%" /></a>
+</div>
+
 # 🤖 Alibodama Support Bot — Cloudflare Edition
 
 [🇮🇷 فارسی](README.md)　|　[🇬🇧 English](README.en.md)
@@ -114,3 +118,13 @@ Webhook باید HTTPS باشد و Telegram از طریق `setWebhook` آپدی�
 ## 🇬🇧 English
 
 Cloudflare Workers based Telegram support bot for Alibodama with D1 database, KV state storage, webhook security, automatic user-to-admin forwarding, admin replies, FAQ, statistics and GitHub/YouTube/Telegram links.
+
+---
+
+<div align="center">
+  <a href="https://github.com/Alibodama"><img src="https://img.shields.io/badge/ALIBODAMA-Developer%20Portfolio-15243B?style=for-the-badge&logo=github&logoColor=white" alt="ALIBODAMA Developer Portfolio" /></a>
+  <br/><br/>
+  <a href="https://github.com/Alibodama">GitHub Profile</a> · <a href="https://www.youtube.com/@alibodama">YouTube</a> · <a href="https://t.me/alibodama">Telegram</a>
+  <br/>
+  <sub>Part of the ALIBODAMA GitHub workspace. Existing project credits, upstream notices, and license terms remain applicable.</sub>
+</div>
