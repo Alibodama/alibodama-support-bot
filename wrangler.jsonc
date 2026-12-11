@@ -5,7 +5,7 @@
   "compatibility_date": "2026-10-06",
   "workers_dev": true,
   "vars": {
-    "ADMIN_CHAT_ID": "6804185478",
+    "ADMIN_CHAT_ID": "",
     "CHANNEL_URL": "https://t.me/alibodama",
     "YOUTUBE_URL": "https://youtube.com/@alibodama",
     "GITHUB_URL": "https://github.com/Alibodama"
@@ -13,12 +13,14 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "alibodama-support-db"
+      "database_name": "alibodama-support-db",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID"
     }
   ],
   "kv_namespaces": [
     {
-      "binding": "KV"
+      "binding": "KV",
+      "id": "REPLACE_WITH_KV_NAMESPACE_ID"
     }
   ]
 }
