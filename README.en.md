@@ -1,3 +1,8 @@
+<!-- ALIBODAMA_PROJECT_PREVIEW -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/projects/alibodama-support-bot.svg" width="100%" alt="alibodama support bot — ALIBODAMA project preview" />
+</div>
+
 # Alibodama Support Bot — Cloudflare Edition
 
 [🇮🇷 فارسی](README.md)　|　[🇬🇧 English](README.en.md)
@@ -72,3 +77,13 @@ python -m unittest discover -s tests -v
 - Do not commit administrator identifiers or user records.
 - Use HTTPS for the webhook.
 - Back up D1 data according to your operational requirements.
+
+---
+
+<div align="center">
+  <a href="https://github.com/Alibodama"><img src="https://img.shields.io/badge/ALIBODAMA-Developer%20Portfolio-15243B?style=for-the-badge&logo=github&logoColor=white" alt="ALIBODAMA Developer Portfolio" /></a>
+  <br/><br/>
+  <a href="https://github.com/Alibodama">GitHub Profile</a> · <a href="https://www.youtube.com/@alibodama">YouTube</a> · <a href="https://t.me/alibodama">Telegram</a>
+  <br/>
+  <sub>Part of the ALIBODAMA GitHub workspace. Existing project credits, upstream notices, and license terms remain applicable.</sub>
+</div>
